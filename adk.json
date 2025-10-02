@@ -1,0 +1,5 @@
+{
+  "name": "video_generation_app",
+  "root": "agents/agent.py",
+  "entry": "root_agent"
+}
